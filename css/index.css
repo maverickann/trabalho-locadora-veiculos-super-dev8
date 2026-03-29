@@ -1,0 +1,22 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nav-bar{
+    background-color: #000000db;
+    color: rgb(206, 182, 0);
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    position:fixed top;
+}
+.nav-bar-itens{
+    display:flex;
+
+}
+img{
+    width: 120px;
+    height: 120px;
+}
